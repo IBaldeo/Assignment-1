@@ -1,0 +1,52 @@
+html, body {
+  height: 100%;                 
+  margin: 0; 
+}
+
+header{
+  background: linear-gradient(135deg, #1B5E20, #66BB6A);
+  padding: 15px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: conic-gradient(from 0deg, #4CAF50, #66BB6A, #2E7D32, #4CAF50);
+  background-repeat: no-repeat;  /* Prevent repeating */
+  background-size: cover;        /* Fills screen*/
+  background-attachment: fixed;
+  color: #fff;
+}
+
+nav ul { 
+  list-style-type: none; 
+  padding: 0; 
+}
+
+nav ul li { 
+  display: inline-block; 
+  margin: 0 15px; 
+}
+
+main { 
+  padding: 20px; 
+  font-size: 1.1em; 
+}
+
+form{
+  font-size: 25px;
+}
+footer {
+  bottom: 0;                /* Stick to bottom */
+  width: 100%;              /* Full width */
+  height: 80px;             /* Footer height */
+  background: linear-gradient(135deg, #1B5E20, #66BB6A);
+  text-align: center;
+  line-height: 80px;        /* Vertically center text in footer */
+  color: #fff;
+}
+
+
+

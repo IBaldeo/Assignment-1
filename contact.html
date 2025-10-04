@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="style-mobile.css" media="only screen and (max-width: 600px)">
+  <link rel="stylesheet" href="style-tablet.css" media="only screen and (min-width: 601px) and (max-width: 1024px)">
+  <link rel="stylesheet" href="style-laptop.css" media="only screen and (min-width: 1025px)">
+</head>
+  <body>
+    <header>
+      <h1>Contact Me!</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </nav>
+    </header>
+  <main>
+    <section>
+      <h2>Leave me some feedback!</h2>
+      <form>
+        <!-- Name must be filled -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Johnny Appleseed"><br><br>
+
+        <!-- Email must be valid format -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Ex. name@email.ca"><br><br>
+
+        <!-- Cell number must be exactly 10 digits -->
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="Ex. 1234567890"><br><br>
+
+        <!-- Comments must be filled -->
+        <label for="message"> Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="40" required></textarea><br><br>
+
+        <input type="submit" value="Submit">
+      </form>
+    </section>
+  </main>
+    <footer>
+      <p>Contact: ian.baldeo@ontariotechu.net | &copy; 2025 Ian Baldeo</p>
+    </footer>
+  </body>
+</html>
